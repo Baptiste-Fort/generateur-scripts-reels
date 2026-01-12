@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Générateur Scripts Reels /// BAPTISTE FORT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;700;800&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brut-accent': '#FF3C00',
+                        'brut-green': '#00FF41',
+                        'brut-purple': '#9D00FF',
+                        'brut-yellow': '#FAFF00',
+                        'bonaparte': '#1B4332',
+                    },
+                    fontFamily: {
+                        sans: ['Space Grotesk', 'sans-serif'],
+                        display: ['Syne', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #f2f2f2;
+            background-image: linear-gradient(#ccc 1px, transparent 1px), linear-gradient(90deg, #ccc 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+
+        .border-hard {
+            border: 3px solid black;
+        }
+
+        .shadow-hard {
+            box-shadow: 8px 8px 0px 0px black;
+        }
+
+        .brut-box {
+            background: white;
+            border: 3px solid black;
+            box-shadow: 8px 8px 0px 0px black;
+            transition: all 0.2s ease;
+        }
+
+        .brut-box:hover {
+            transform: translate(-4px, -4px);
+            box-shadow: 12px 12px 0px 0px black;
+        }
+
+        .marquee-container {
+            overflow: hidden;
+            white-space: nowrap;
+        }
+
+        .marquee-content {
+            display: inline-block;
+            animation: marquee 25s linear infinite;
+        }
+
+        @keyframes marquee {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+    </style>
+</head>
+
+<body class="text-black selection:bg-brut-yellow">
+
+    <nav class="fixed top-0 w-full z-50 bg-white border-b-4 border-black flex justify-between items-stretch">
+        <div class="px-6 py-4 bg-black text-white font-display font-bold text-2xl tracking-tighter">BAPTISTE<span
+                class="text-brut-yellow">/</span>FORT</div>
+        <div class="hidden md:flex flex-1 items-center overflow-hidden bg-bonaparte border-l-4 border-black border-r-4">
+            <div class="marquee-container w-full font-mono font-bold text-sm text-white">
+                <div class="marquee-content">
+                    /// GÉNÉRATEUR DE SCRIPTS REELS /// CHATBOT IA BONAPARTE /// INTERFACE SUR-MESURE ///
+                    /// GÉNÉRATEUR DE SCRIPTS REELS /// CHATBOT IA BONAPARTE /// INTERFACE SUR-MESURE ///
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="pt-32 pb-20 px-4 md:px-8 max-w-7xl mx-auto">
+        <div class="bg-white border-hard p-8 md:p-12 shadow-hard mb-12 relative">
+            <div
+                class="absolute -top-4 -left-4 bg-brut-purple text-white font-mono font-bold px-4 py-2 border-hard transform -rotate-2">
+                PROPOSITION DE MISSION</div>
+            <h1 class="font-display font-black text-4xl md:text-6xl mb-8 leading-none">
+                GÉNÉRATEUR DE<br><span class="text-bonaparte">SCRIPTS REELS</span>
+            </h1>
+            <div class="space-y-4 text-lg font-sans font-medium max-w-4xl">
+                <p>Vos agents passent du temps à rédiger des scripts pour leurs Reels Instagram. Je vous propose un
+                    <strong>outil sur-mesure</strong> qui génère ces scripts automatiquement.</p>
+                <p>L'interface est pensée pour Bonaparte : simple, efficace, aux couleurs de votre marque. Les agents
+                    renseignent leur sujet et le chatbot génère un script prêt à tourner.</p>
+                <p class="font-bold">C'est un assistant IA dédié à la création de contenu vidéo pour vos équipes.</p>
+            </div>
+        </div>
+
+        <div class="grid md:grid-cols-12 gap-8 items-stretch">
+            <div class="md:col-span-8 bg-bonaparte text-white border-hard p-8 md:p-12 shadow-hard">
+                <h2 class="font-display font-black text-4xl md:text-5xl mb-6 text-brut-green">
+                    <span class="text-white text-lg font-mono block mb-2 font-normal">// L'OUTIL</span>
+                    UN CHATBOT<br>POUR VOS REELS
+                </h2>
+                <div class="grid grid-cols-2 gap-6 mt-8">
+                    <div class="border border-gray-600 p-6 text-center">
+                        <div class="font-display font-black text-3xl text-brut-green">🎬</div>
+                        <div class="font-mono text-sm text-gray-300 mt-2">Scripts vidéo</div>
+                    </div>
+                    <div class="border border-gray-600 p-6 text-center">
+                        <div class="font-display font-black text-3xl text-brut-yellow">🤖</div>
+                        <div class="font-mono text-sm text-gray-300 mt-2">Chatbot IA</div>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="md:col-span-4 bg-brut-yellow border-hard p-8 shadow-hard flex flex-col justify-center transform rotate-1">
+                <h3 class="font-bold font-mono text-xl mb-4 border-b-4 border-black pb-2">EN BREF</h3>
+                <p class="font-bold text-lg">Interface aux couleurs Bonaparte + chatbot IA pour générer des scripts
+                    Reels.</p>
+                <p class="text-sm mt-4">3 jours. 1 050 €.</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="px-4 md:px-8 max-w-7xl mx-auto pb-32 space-y-24">
+
+        <section class="brut-box p-0">
+            <div class="bg-black text-white p-4 md:p-6 border-b-4 border-black">
+                <h2 class="font-display font-black text-3xl md:text-4xl text-brut-accent">01. LE BESOIN</h2>
+            </div>
+            <div class="p-8 md:p-12">
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div>
+                        <p class="mb-4">Vos agents immobiliers doivent publier régulièrement sur Instagram. Les Reels
+                            sont le format qui fonctionne le mieux, mais créer un bon script prend du temps.</p>
+                        <p class="mb-4">Entre trouver l'accroche, structurer le contenu et adapter le ton Bonaparte,
+                            chaque script peut prendre 20 à 30 minutes.</p>
+                        <p class="font-bold text-lg">Avec un outil dédié, vos agents génèrent un script en 30 secondes.
+                        </p>
+                    </div>
+                    <div class="bg-gray-100 p-6 border-hard">
+                        <p class="mb-2 font-bold text-brut-accent">Ce que l'outil fait :</p>
+                        <ul class="list-disc pl-5 text-sm space-y-2">
+                            <li>Génère des scripts de 30 à 60 secondes</li>
+                            <li>Adapte le ton à la marque Bonaparte</li>
+                            <li>Propose des accroches percutantes</li>
+                            <li>Structure le contenu automatiquement</li>
+                            <li>Suggère des appels à l'action</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="brut-box p-0">
+            <div class="bg-bonaparte text-white p-4 md:p-6 border-b-4 border-black">
+                <h2 class="font-display font-black text-3xl md:text-4xl">02. L'INTERFACE</h2>
+            </div>
+            <div class="p-8 md:p-12">
+                <p class="text-lg mb-8">Je crée une interface web simple et élégante aux couleurs de Bonaparte :</p>
+                <div class="grid md:grid-cols-3 gap-6 mb-8">
+                    <div class="border-hard p-6 bg-bonaparte text-white">
+                        <div class="font-mono text-brut-green font-bold mb-2">BRANDING</div>
+                        <h4 class="font-bold text-lg mb-2">Couleurs Bonaparte</h4>
+                        <p class="text-sm text-gray-300">Vert Bonaparte, typographie soignée, logo intégré. L'outil
+                            ressemble à votre marque.</p>
+                    </div>
+                    <div class="border-hard p-6">
+                        <div class="font-mono text-brut-green font-bold mb-2">CHATBOT</div>
+                        <h4 class="font-bold text-lg mb-2">Conversation naturelle</h4>
+                        <p class="text-sm">L'agent tape sa demande, le chatbot répond avec un script structuré. Simple
+                            comme une conversation.</p>
+                    </div>
+                    <div class="border-hard p-6">
+                        <div class="font-mono text-brut-green font-bold mb-2">RESPONSIVE</div>
+                        <h4 class="font-bold text-lg mb-2">Mobile-friendly</h4>
+                        <p class="text-sm">L'interface fonctionne sur ordinateur et mobile. Les agents peuvent
+                            l'utiliser n'importe où.</p>
+                    </div>
+                </div>
+                <div class="bg-black text-white p-6 border-hard">
+                    <p class="font-bold text-brut-green mb-2">Exemple d'utilisation :</p>
+                    <p class="font-mono text-sm text-gray-300">Agent : "Je veux un Reel sur les 3 erreurs à éviter quand
+                        on achète un appartement"</p>
+                    <p class="font-mono text-sm text-brut-yellow mt-2">→ Le chatbot génère un script de 45 secondes avec
+                        accroche, 3 points clés et appel à l'action.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="brut-box p-0">
+            <div class="bg-brut-purple text-white p-4 md:p-6 border-b-4 border-black">
+                <h2 class="font-display font-black text-3xl md:text-4xl">03. COMMENT ÇA MARCHE</h2>
+            </div>
+            <div class="p-8 md:p-12">
+                <div class="grid md:grid-cols-4 gap-4 mb-8">
+                    <div class="border-hard p-4 text-center bg-black text-white">
+                        <div class="font-mono text-brut-yellow text-xs mb-2">ÉTAPE 1</div>
+                        <div class="font-bold">L'agent ouvre l'outil</div>
+                        <div class="text-xs text-gray-400 mt-2">Via un lien ou un bookmark</div>
+                    </div>
+                    <div class="border-hard p-4 text-center bg-black text-white">
+                        <div class="font-mono text-brut-yellow text-xs mb-2">ÉTAPE 2</div>
+                        <div class="font-bold">Il tape son sujet</div>
+                        <div class="text-xs text-gray-400 mt-2">"Un Reel sur..."</div>
+                    </div>
+                    <div class="border-hard p-4 text-center bg-black text-white">
+                        <div class="font-mono text-brut-yellow text-xs mb-2">ÉTAPE 3</div>
+                        <div class="font-bold">L'IA génère</div>
+                        <div class="text-xs text-gray-400 mt-2">Script complet en 5 sec</div>
+                    </div>
+                    <div class="border-hard p-4 text-center bg-brut-green text-black">
+                        <div class="font-mono text-xs mb-2">ÉTAPE 4</div>
+                        <div class="font-bold">Il copie et tourne</div>
+                        <div class="text-xs mt-2">Script prêt à filmer</div>
+                    </div>
+                </div>
+                <p>L'outil est hébergé en ligne. Pas besoin d'installation. Les agents y accèdent depuis n'importe quel
+                    appareil.</p>
+            </div>
+        </section>
+
+        <section class="brut-box p-0">
+            <div class="bg-brut-yellow text-black p-4 md:p-6 border-b-4 border-black">
+                <h2 class="font-display font-black text-3xl md:text-4xl">04. TECHNOLOGIE</h2>
+            </div>
+            <div class="p-8 md:p-12">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="font-bold mb-4">🤖 Intelligence Artificielle</h3>
+                        <p class="text-sm mb-4">J'utilise l'API Claude d'Anthropic pour générer les scripts. C'est l'IA
+                            la plus performante pour la rédaction créative.</p>
+                        <p class="text-sm">Le prompt est personnalisé pour Bonaparte : ton professionnel mais
+                            accessible, structure adaptée aux Reels, vocabulaire immobilier.</p>
+                    </div>
+                    <div>
+                        <h3 class="font-bold mb-4">💻 Interface Web</h3>
+                        <p class="text-sm mb-4">L'interface est développée en JavaScript moderne. Elle communique avec
+                            un backend Python qui gère les appels à l'API Claude.</p>
+                        <p class="text-sm">Hébergement inclus. Vous avez juste un lien à partager à vos équipes.</p>
+                    </div>
+                </div>
+                <div class="bg-black text-white p-4 border-hard mt-6 font-mono text-sm">
+                    <div class="grid grid-cols-4 gap-4 text-center">
+                        <div><span class="text-brut-green">Frontend</span><br>JavaScript</div>
+                        <div><span class="text-brut-yellow">Backend</span><br>Python</div>
+                        <div><span class="text-brut-purple">IA</span><br>Claude API</div>
+                        <div><span class="text-brut-accent">Hosting</span><br>Cloud</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="brut-box p-8">
+            <div class="border-b-4 border-black pb-4 mb-6">
+                <h2 class="font-display font-black text-2xl">05. CE QUE JE LIVRE</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="p-4 border-hard bg-brut-green">
+                    <h4 class="font-bold mb-2">L'outil fonctionnel</h4>
+                    <p class="text-sm">Interface + chatbot, prêts à utiliser. Lien accessible à tous vos agents.</p>
+                </div>
+                <div class="p-4 border-hard">
+                    <h4 class="font-bold mb-2">Documentation</h4>
+                    <p class="text-sm">Guide d'utilisation pour vos équipes. Comment obtenir les meilleurs résultats.
+                    </p>
+                </div>
+                <div class="p-4 border-hard">
+                    <h4 class="font-bold mb-2">Support</h4>
+                    <p class="text-sm">Si quelque chose ne fonctionne pas, je corrige. Ajustements du prompt inclus.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="brut-box p-0 bg-brut-accent text-white">
+            <div class="p-8 md:p-12">
+                <h2 class="font-display font-black text-4xl border-b-4 border-white pb-6 mb-8">06. INVESTISSEMENT</h2>
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <p class="mb-6 text-lg">Le prix comprend le développement complet, l'hébergement initial et le
+                            support.</p>
+                        <ul class="space-y-2 text-sm font-mono">
+                            <li>✓ Interface web aux couleurs Bonaparte</li>
+                            <li>✓ Chatbot avec API Claude</li>
+                            <li>✓ Backend Python</li>
+                            <li>✓ Hébergement cloud</li>
+                            <li>✓ Prompt optimisé pour les Reels</li>
+                            <li>✓ Documentation utilisateur</li>
+                            <li>✓ Support et ajustements</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white text-black p-8 border-hard shadow-hard text-center">
+                        <span class="block font-mono text-xs text-gray-500 uppercase mb-2">Montant Total HT</span>
+                        <span class="block font-display font-black text-6xl tracking-tight">1 050 €</span>
+                        <span class="block font-mono text-brut-accent mt-2">3 jours de travail</span>
+                        <div class="mt-4 pt-4 border-t-2 border-black text-xs text-left">TVA non applicable (art. 293 B
+                            du CGI)</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="brut-box p-8">
+            <div class="border-b-4 border-black pb-4 mb-6">
+                <h2 class="font-display font-black text-2xl">07. PROCHAINES ÉTAPES</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="p-4 border-hard bg-brut-yellow">
+                    <div class="font-mono text-xs mb-2">01</div>
+                    <h4 class="font-bold mb-2">Validation</h4>
+                    <p class="text-sm">Vous validez cette proposition et le devis.</p>
+                </div>
+                <div class="p-4 border-hard">
+                    <div class="font-mono text-xs mb-2">02</div>
+                    <h4 class="font-bold mb-2">Développement</h4>
+                    <p class="text-sm">Je développe l'interface et configure le chatbot (3 jours).</p>
+                </div>
+                <div class="p-4 border-hard bg-brut-green">
+                    <div class="font-mono text-xs mb-2">03</div>
+                    <h4 class="font-bold mb-2">Livraison</h4>
+                    <p class="text-sm">Vous recevez le lien. Vos agents peuvent commencer.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-black text-white py-20 px-4 md:px-8 border-t-8 border-bonaparte">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="mb-12 font-sans text-xl leading-relaxed">
+                <p class="font-bold mb-4">Un outil simple pour vos équipes.</p>
+                <p class="mb-4">Vos agents tapent leur sujet, l'IA génère le script.</p>
+                <p class="mb-8">3 jours. 1 050 €.</p>
+            </div>
+            <a href="https://wa.me/33626105640?text=Je%20suis%20interesse%20par%20le%20generateur%20de%20scripts%20Reels"
+                target="_blank"
+                class="inline-block font-display font-black text-3xl md:text-5xl bg-bonaparte text-white px-12 py-6 border-4 border-white shadow-[8px_8px_0px_0px_white] hover:bg-white hover:text-black transition-all transform hover:-translate-y-2">
+                ON LANCE LE PROJET ?
+            </a>
+        </div>
+    </footer>
+
+    <script>
+        gsap.registerPlugin(ScrollTrigger);
+        gsap.utils.toArray('section').forEach(s => gsap.from(s, { opacity: 0, y: 50, duration: 0.8, scrollTrigger: { trigger: s, start: "top 90%" } }));
+        gsap.from("h1", { y: 50, opacity: 0, duration: 1, delay: 0.3 });
+    </script>
+</body>
+
+</html>
